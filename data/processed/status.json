@@ -1,6 +1,6 @@
 {
   "corp_code": "01238169",
-  "generated_at": "2026-11-01T05:53:27Z",
+  "generated_at": "2026-12-01T15:52:11Z",
   "statuses": [
     {
       "year": 2010,
@@ -461,15 +461,8 @@
       "year": 2026,
       "report": "quarterly_q3",
       "fs_div": "CFS",
-      "status": "error",
-      "reason": "DART 013: 조회된 데이타가 없습니다."
-    },
-    {
-      "year": 2026,
-      "report": "quarterly_q3",
-      "fs_div": "OFS",
-      "status": "error",
-      "reason": "DART 013: 조회된 데이타가 없습니다."
+      "status": "ok",
+      "filing_no": "20261116001033"
     }
   ]
 }
